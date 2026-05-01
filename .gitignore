@@ -1,0 +1,6 @@
+# ignore compiled class files
+bin/
+*.class
+
+#ignore VS code settings
+.vscode/
